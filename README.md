@@ -1,6 +1,6 @@
 # SK Games
 
-A collection of classic browser games by [Shalom Karr](https://shalomkarr.pages.dev/).
+A collection of classic browser games by [Shalom Karr](https://shalomkarr.com/).
 
 Pure HTML/JS — no installs, no accounts, no ads. Companion to [SK Tools](https://sk-tools.pages.dev/).
 
